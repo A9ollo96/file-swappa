@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>File Converter</h1>
+        <p>Convert your files to different formats</p>
+        <div class="converter">
+            <input type="file" id="fileInput">
+            <div class="options">
+                <label for="outputFormat">Convert to:</label>
+                <select id="outputFormat">
+                    <option value="png">PNG</option>
+                    <option value="jpg">JPG</option>
+                    <option value="gif">GIF</option>
+                    <option value="pdf">PDF</option>
+                    <option value="mp3">MP3</option>
+                    <option value="wav">WAV</option>
+                </select>
+            </div>
+            <button id="convertBtn">Convert</button>
+        </div>
+        <div class="result">
+            <a id="downloadLink" style="display: none;">Download Converted File</a>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
